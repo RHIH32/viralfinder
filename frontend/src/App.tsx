@@ -74,7 +74,7 @@ const MOCK_DATA: Audio[] = Array.from({ length: 12 }).map((_, i) => ({
     }))
 }));
 
-const API_URL = 'https://viral-backend-1qbi.onrender.com/api';
+const API_URL = 'https://viralfinder.onrender.com/api';
 
 const api = {
   getTop: async () => {
